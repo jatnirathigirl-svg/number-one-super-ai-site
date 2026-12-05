@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NUMBER ONE SUPER AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090d1b;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 16px;text-align:center;
+ background:#111a30;border-bottom:1px solid #344568;
+}
+header h1{color:#65c8ff;font-size:25px}
+header p{color:#b8c8df}
+main{max-width:850px;margin:auto;padding:20px}
+.hero{text-align:center;padding:35px 10px}
+.hero h2{font-size:30px;color:#8ad8ff}
+.hero p{color:#b9c5d8;line-height:1.6}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ gap:14px;margin-top:25px
+}
+.card{
+ background:#151f38;border:1px solid #34486c;
+ border-radius:15px;padding:20px 12px;text-align:center;
+}
+.card .emoji{font-size:32px}
+.card h3{font-size:16px}
+.card p{font-size:13px;color:#b7c5d9}
+button{
+ background:#167ac0;color:white;border:0;
+ padding:12px 18px;border-radius:9px;
+ font-weight:bold;cursor:pointer
+}
+.chat{
+ margin-top:25px;background:#151f38;
+ border:1px solid #34486c;border-radius:15px;padding:18px
+}
+input{
+ width:100%;padding:14px;margin:10px 0;
+ border-radius:8px;border:1px solid #526487;
+ background:#0b1325;color:white
+}
+#answer{white-space:pre-wrap;color:#bde7ff;line-height:1.5}
+footer{text-align:center;color:#9aaac2;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>✦ NUMBER ONE SUPER AI ✦</h1>
+<p>Your Smart AI World</p>
+</header>
+<main>
+<section class="hero">
+<h2>Welcome to the Future</h2>
+<p>One Platform. Many AI Possibilities.<br>
+Explore smart tools for creativity, learning and productivity.</p>
+</section>
+
+<h2>✦ Explore AI Tools</h2>
+<section class="grid">
+<div class="card"><div class="emoji">🤖</div><h3>AI Chat</h3><p>Smart conversation assistant</p></div>
+<div class="card"><div class="emoji">🎨</div><h3>Image Generator</h3><p>Creative image tools</p></div>
+<div class="card"><div class="emoji">🎬</div><h3>Video Generator</h3><p>Video creation tools</p></div>
+<div class="card"><div class="emoji">🎙️</div><h3>Voice Assistant</h3><p>Voice-based assistance</p></div>
+<div class="card"><div class="emoji">💻</div><h3>Coding Assistant</h3><p>Explore coding help</p></div>
+<div class="card"><div class="emoji">📚</div><h3>AI Study Helper</h3><p>Learning made easier</p></div>
+</section>
+
+<section class="chat">
+<h2>🤖 Try Your Assistant</h2>
+<p>Enter a message to test the website interface.</p>
+<input id="question" placeholder="Type your message here...">
+<button onclick="reply()">Send Message</button>
+<p id="answer"></p>
+</section>
+</main>
+<footer>© 2026 NUMBER ONE SUPER AI</footer>
+<script>
+function reply(){
+ const q=document.getElementById('question').value.trim();
+ const a=document.getElementById('answer');
+ if(!q){a.textContent="Please enter a message.";return;}
+ a.textContent="Your message: "+q+
+ "\nThe AI connection will be added in the next development stage.";
+}
+</script>
+</body>
+  </html>
+                                              
